@@ -1,0 +1,44 @@
+{
+  "1": {
+    "horizon_hours": 1,
+    "MAE": 8.385773501006067,
+    "RMSE": 11.172323475826245,
+    "baseline_last_value_MAE": 12.410289189443759,
+    "baseline_last_value_RMSE": 16.805088029782965,
+    "test_rows": 11672,
+    "train_rows": 36428,
+    "split_time": "2017-03-01 09:00:00",
+    "test_start": "2017-03-01 09:00:00",
+    "test_end": "2017-06-30 23:00:00",
+    "data_source": "User-supplied traffic.csv (hourly vehicle counts; anonymous junction IDs)",
+    "data_note": "Anonymous junction IDs are assigned illustrative Shiraz road labels. This is scenario simulation, not verified Shiraz traffic data. Congestion index is a relative normalization of vehicle counts."
+  },
+  "3": {
+    "horizon_hours": 3,
+    "MAE": 9.484696109296781,
+    "RMSE": 12.379296204533148,
+    "baseline_last_value_MAE": 17.948199603134874,
+    "baseline_last_value_RMSE": 23.534039480042303,
+    "test_rows": 11672,
+    "train_rows": 36412,
+    "split_time": "2017-03-01 07:00:00",
+    "test_start": "2017-03-01 07:00:00",
+    "test_end": "2017-06-30 23:00:00",
+    "data_source": "User-supplied traffic.csv (hourly vehicle counts; anonymous junction IDs)",
+    "data_note": "Anonymous junction IDs are assigned illustrative Shiraz road labels. This is scenario simulation, not verified Shiraz traffic data. Congestion index is a relative normalization of vehicle counts."
+  },
+  "6": {
+    "horizon_hours": 6,
+    "MAE": 10.534960143302271,
+    "RMSE": 13.602815108115413,
+    "baseline_last_value_MAE": 24.762944242352052,
+    "baseline_last_value_RMSE": 31.051143127388862,
+    "test_rows": 11668,
+    "train_rows": 36392,
+    "split_time": "2017-03-01 05:00:00",
+    "test_start": "2017-03-01 05:00:00",
+    "test_end": "2017-06-30 23:00:00",
+    "data_source": "User-supplied traffic.csv (hourly vehicle counts; anonymous junction IDs)",
+    "data_note": "Anonymous junction IDs are assigned illustrative Shiraz road labels. This is scenario simulation, not verified Shiraz traffic data. Congestion index is a relative normalization of vehicle counts."
+  }
+}

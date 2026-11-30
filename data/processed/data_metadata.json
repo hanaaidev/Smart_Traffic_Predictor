@@ -1,0 +1,20 @@
+{
+  "reference_source": "User-supplied traffic.csv (hourly vehicle counts; anonymous junction IDs)",
+  "records": 48120,
+  "roads": [
+    "خیابان زند",
+    "بلوار چمران",
+    "بلوار معالی‌آباد",
+    "بلوار عفیف‌آباد"
+  ],
+  "start": "2015-11-01 00:00:00",
+  "end": "2017-06-30 23:00:00",
+  "sampling": "hourly",
+  "junction_mapping": {
+    "1": "خیابان زند",
+    "2": "بلوار چمران",
+    "3": "بلوار معالی‌آباد",
+    "4": "بلوار عفیف‌آباد"
+  },
+  "important_note": "Anonymous junction IDs are assigned illustrative Shiraz road labels. This is scenario simulation, not verified Shiraz traffic data. Congestion index is a relative normalization of vehicle counts."
+}
